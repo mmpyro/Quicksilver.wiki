@@ -1,0 +1,15 @@
+## Environment variables
+First thing which you should do is adding a path to directory where Quicksilver.exe file is located.
+You can do it by:
+* go to Control Panel\All Control Panel Items\System
+* click Change settings
+* Advanced tab and next click Environment variables button
+* Add full path into PATH variable
+
+After that you will able to start quicksilver by typing _quicksilver_ into windows command prompt.
+
+## Arguments
+When you run quicksilver without arguments it stats looking a _quicksilver.json_ file in local directory.
+If _quicksilver.json_ is not present we will see an error information.
+
+* **help**
