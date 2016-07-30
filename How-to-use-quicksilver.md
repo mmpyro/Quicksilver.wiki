@@ -1,5 +1,7 @@
+#Windows
 ## Environment variables
-First thing which you should do is adding a path to directory where Quicksilver.exe file is located.
+First you need .net framework 4.6.1
+Second thing which you should do is adding a path to directory where Quicksilver.exe file is located.
 You can do it by:
 * go to Control Panel\All Control Panel Items\System
 * click Change settings
@@ -7,6 +9,14 @@ You can do it by:
 * Add full path into PATH variable
 
 After that you will able to start quicksilver by typing _quicksilver_ into windows command prompt.
+
+#Linux
+## Environment variables
+First you need mono 4.4 or higher. Because .net framework 4.6.1 is needed.
+Second thing which you should do is adding a path to directory where Quicksilver.exe file is located.
+You can do it by:
+`export quicksilver='mono <full_path>/Quicksilver.exe'`
+After that you will able to start quicksilver by typing _$quicksilver_ into terminal
 
 ## Arguments
 When you run quicksilver without arguments it stats looking a _quicksilver.json_ file in local directory.
