@@ -10,8 +10,9 @@ After that you will able to start quicksilver by typing _quicksilver_ into windo
 
 ## Arguments
 When you run quicksilver without arguments it stats looking a _quicksilver.json_ file in local directory.
-If _quicksilver.json_ is not present we will see an error information.
+If _quicksilver.json_ is not present we will see an error information. When it starts you can stop it by pressing **ctrl+c** keys.
 
 * **help** show information about other arguments and how invoke quicksilver application
 * **init** creates quicksilver.json file (similar to npm init)
 * **<dir_path>** path where quicksilver.json file is located
+
